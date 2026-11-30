@@ -4,7 +4,7 @@ published: 2023-10-01
 description: A simple example of a Markdown blog post.
 tags: [Markdown, Blogging, Demo]
 category: Examples
-draft: false
+draft: true
 ---
 
 # An h1 header
@@ -72,9 +72,9 @@ Now a nested list:
 
 1. First, get these ingredients:
 
-    - carrots
-    - celery
-    - lentils
+   - carrots
+   - celery
+   - lentils
 
 2. Boil some water.
 
